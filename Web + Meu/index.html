@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>El Viejo Oso — Chocolatería Artesanal</title>
+  <meta name="description"
+    content="Chocolatería artesanal de autor. Bombones, trufas, tabletas y figuras elaboradas con las mejores materias primas del mundo." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,600&family=Jost:wght@300;400;500;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <a href="#hero" class="nav-logo">
+      <img src="d5425b68-9a92-4219-a851-e92746a1f6e0_a5-page-0001.webp" alt="El Viejo Oso" />
+    </a>
+    <ul class="nav-links">
+      <li><a href="#catalogo">Catálogo</a></li>
+      <li><a href="#figuras">Figuras</a></li>
+      <li><a href="#tabletas">Tabletas</a></li>
+      <li><a href="#cuidados">Cuidados</a></li>
+      <li><a href="#faq">FAQs</a></li>
+    </ul>
+    <button class="btn-cta nav-cta" disabled title="Próximamente">Pedir ahora</button>
+    <button class="nav-burger" id="burger" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobile-menu">
+    <ul>
+      <li><a href="#catalogo" class="mm-link">Catálogo</a></li>
+      <li><a href="#figuras" class="mm-link">Figuras</a></li>
+      <li><a href="#tabletas" class="mm-link">Tabletas</a></li>
+      <li><a href="#cuidados" class="mm-link">Cuidados</a></li>
+      <li><a href="#faq" class="mm-link">FAQs</a></li>
+    </ul>
+    <button class="btn-cta" disabled title="Próximamente" style="width:100%;margin-top:1.5rem">Pedir ahora —
+      Próximamente</button>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <img src="imgs/Box_p4.jpg" alt="Cajas de bombones El Viejo Oso" class="hero-img" loading="eager" />
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <img src="d5425b68-9a92-4219-a851-e92746a1f6e0_a5-page-0001.webp" alt="El Viejo Oso" class="hero-logo" />
+      <p class="hero-tagline">Chocolatería artesanal de autor</p>
+      <p class="hero-sub">Elaborados sin conservantes, con las mejores materias primas del mundo.<br>Cada pieza, una
+        obra.</p>
+      <div class="hero-cta">
+        <button class="btn-cta btn-cta--large" disabled title="Próximamente">
+          Pedir ahora — pickup
+        </button>
+        <span class="cta-note">✦ Próximamente disponible online</span>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Explorar</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- INTRO -->
+  <section class="intro">
+    <div class="intro-inner">
+      <p class="intro-quote">"Cada bombón lleva tiempo, técnica y las mejores materias primas del mundo. No somos una
+        fábrica — somos un taller."</p>
+    </div>
+  </section>
+
+  <!-- CATÁLOGO -->
+  <section class="section" id="catalogo">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Nuestros productos</span>
+        <h2 class="section-title">Catálogo</h2>
+      </div>
+
+      <!-- CAJAS -->
+      <div class="subsection" id="cajas">
+        <h3 class="subsection-title">Cajas de Bombones y Trufas</h3>
+        <p class="subsection-desc">Elegí el tamaño que necesitás. Todas las cajas incluyen una selección de nuestros
+          bombones y trufas artesanales.</p>
+        <div class="catalog-split">
+          <div class="catalog-img-wrap">
+            <img src="imgs/Box_p1.jpg" alt="Cajas de bombones El Viejo Oso" loading="lazy" />
+          </div>
+          <div class="boxes-grid">
+            <div class="box-card">
+              <div class="box-size">60 gr</div>
+              <div class="box-price">$ 16.900</div>
+              <div class="box-people">Para 1 a 2 personas</div>
+            </div>
+            <div class="box-card">
+              <div class="box-size">120 gr</div>
+              <div class="box-price">$ 32.200</div>
+              <div class="box-people">Para 2 a 4 personas</div>
+            </div>
+            <div class="box-card">
+              <div class="box-size">180 gr</div>
+              <div class="box-price">$ 47.000</div>
+              <div class="box-people">Para 4 a 6 personas</div>
+            </div>
+            <div class="box-card">
+              <div class="box-size">240 gr</div>
+              <div class="box-price">$ 62.500</div>
+              <div class="box-people">Para 6 a 8 personas</div>
+            </div>
+            <div class="box-card box-card--featured">
+              <div class="box-size">360 gr</div>
+              <div class="box-price">$ 91.500</div>
+              <div class="box-people">Para 8 a 12 personas</div>
+            </div>
+            <div class="box-card box-card--featured">
+              <div class="box-size">450 gr</div>
+              <div class="box-price">$ 114.000</div>
+              <div class="box-people">Para 12 a 15 personas</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- BOMBONES -->
+      <div class="subsection" id="bombones">
+        <h3 class="subsection-title">Bombones <span class="duration-tag">Duración 30 días</span></h3>
+        <p class="subsection-desc">Elaborados con coberturas belgas y francesas. Cada variedad es una experiencia
+          distinta.</p>
+        <div class="catalog-split catalog-split--reverse">
+          <div class="catalog-img-wrap">
+            <img src="imgs/Box_p2.jpg" alt="Variedades de bombones" loading="lazy" />
+          </div>
+          <div class="bombon-list">
+            <div class="bombon-item"><span class="bombon-name">Biscoff</span><span class="bombon-desc">Chocolate con
+                leche, ganache biscoff y base de galletas especiadas</span></div>
+            <div class="bombon-item"><span class="bombon-name">Dulce de leche</span><span class="bombon-desc">Chocolate
+                con leche y dulce de leche</span></div>
+            <div class="bombon-item"><span class="bombon-name">Tiramisú</span><span class="bombon-desc">Chocolate
+                amargo, relleno mascarpone y crocante de galleta</span></div>
+            <div class="bombon-item"><span class="bombon-name">Cheesecake</span><span class="bombon-desc">Chocolate
+                amargo, frutos rojos, mascarpone y crocante de galleta</span></div>
+            <div class="bombon-item"><span class="bombon-name">Milk Nougat</span><span class="bombon-desc">Chocolate con
+                leche y nougat de avellanas</span></div>
+            <div class="bombon-item"><span class="bombon-name">Black Nougat</span><span class="bombon-desc">Chocolate
+                amargo, nougat de avellanas y crocante de almendras</span></div>
+            <div class="bombon-item"><span class="bombon-name">Toffee Caramel</span><span class="bombon-desc">Chocolate
+                con leche, caramelo con sal patagónica y nougat crocante con cereal</span></div>
+            <div class="bombon-item"><span class="bombon-name">Peanut Butter</span><span class="bombon-desc">Chocolate
+                con leche, mantequilla de maní y crocante de maní</span></div>
+            <div class="bombon-item"><span class="bombon-name">Pistacho</span><span class="bombon-desc">Chocolate
+                blanco, praliné y nougat de pistacho</span></div>
+            <div class="bombon-item"><span class="bombon-name">Sambayón</span><span class="bombon-desc">Chocolate
+                amargo, ganache de sambayón y crocante de almendra</span></div>
+            <div class="bombon-item"><span class="bombon-name">Maracuyá</span><span class="bombon-desc">Chocolate con
+                leche y ganache de maracuyá</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TRUFAS -->
+      <div class="subsection" id="trufas">
+        <h3 class="subsection-title">Trufas <span class="duration-tag duration-tag--urgent">Duración 7 días</span></h3>
+        <p class="subsection-desc">Elaboradas con materias primas frescas, sin conservantes. Su corta vida útil es
+          prueba de su pureza artesanal.</p>
+        <div class="catalog-split">
+          <div class="catalog-img-wrap">
+            <img src="imgs/Box_p3.jpg" alt="Trufas artesanales" loading="lazy" />
+          </div>
+          <div class="bombon-list">
+            <div class="bombon-item"><span class="bombon-name">Dulce de leche</span><span class="bombon-desc">Ganache de
+                dulce de leche con nueces en chocolate leche</span></div>
+            <div class="bombon-item"><span class="bombon-name">Cointreau</span><span class="bombon-desc">Ganache de
+                licor en chocolate amargo 60% con azúcar cristal</span></div>
+            <div class="bombon-item"><span class="bombon-name">Frambuesas</span><span class="bombon-desc">Ganache de
+                frambuesa en chocolate amargo 60%</span></div>
+            <div class="bombon-item"><span class="bombon-name">Café</span><span class="bombon-desc">Ganache de café en
+                chocolate con leche con cacao amargo</span></div>
+            <div class="bombon-item"><span class="bombon-name">Amargo</span><span class="bombon-desc">Ganache de
+                chocolate amargo 70% con nibs de cacao</span></div>
+            <div class="bombon-item"><span class="bombon-name">Avellanas</span><span class="bombon-desc">Ganache de
+                avellanas en chocolate con leche</span></div>
+            <div class="bombon-item"><span class="bombon-name">Almendras</span><span class="bombon-desc">Ganache de
+                almendras en chocolate amargo 60%</span></div>
+            <div class="bombon-item"><span class="bombon-name">Arándanos</span><span class="bombon-desc">Ganache de
+                arándanos en chocolate amargo 60%</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FIGURAS -->
+  <section class="section section--dark" id="figuras">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Especiales y regalos</span>
+        <h2 class="section-title">Figuras de Chocolate</h2>
+        <p class="section-lead">Piezas únicas, ideales para regalo. Disponibles fuera de temporada con pedido
+          anticipado.</p>
+      </div>
+      <div class="figuras-grid">
+        <div class="figura-card">
+          <div class="figura-img-wrap">
+            <img src="imgs/Figuras_p1.jpg" alt="Figuras de chocolate" loading="lazy" />
+          </div>
+          <div class="figura-items">
+            <div class="figura-item"><span class="figura-name">Corazón</span><span class="figura-spec">Choc. leche y
+                amargo 60% mixto, relleno almendras tostadas · 100 gr · 10 cm</span></div>
+            <div class="figura-item"><span class="figura-name">Habano</span><span class="figura-spec">Chocolate amargo
+                60%, relleno de nougat de avellanas · 80 gr · 19 cm</span></div>
+            <div class="figura-item"><span class="figura-name">Botellas</span><span class="figura-spec">Choc. con leche
+                o amargo 60%, relleno de almendras tostadas · 170 gr · 21 cm</span></div>
+          </div>
+        </div>
+        <div class="figura-card">
+          <div class="figura-img-wrap">
+            <img src="imgs/Figuras_p2.jpg" alt="Figuras de chocolate variadas" loading="lazy" />
+          </div>
+          <div class="figura-items">
+            <div class="figura-item"><span class="figura-name">Perrito Mini</span><span class="figura-spec">Chocolate
+                con leche, figura hueca · 15 gr · 5 cm</span></div>
+            <div class="figura-item"><span class="figura-name">Gatito de la Suerte</span><span
+                class="figura-spec">Chocolate con leche, figura hueca · 15 gr · 5 cm</span></div>
+            <div class="figura-item"><span class="figura-name">Perrito Medium</span><span class="figura-spec">Chocolate
+                con leche, figura hueca · 70 gr · 9 cm</span></div>
+            <div class="figura-item"><span class="figura-name">Sonajero</span><span class="figura-spec">Chocolate con
+                leche y blanco, figura hueca · 200 gr · 16 cm</span></div>
+          </div>
+        </div>
+        <div class="figura-card">
+          <div class="figura-img-wrap">
+            <img src="imgs/Figuras_p3.jpg" alt="Más figuras de chocolate" loading="lazy" />
+          </div>
+          <div class="figura-items">
+            <div class="figura-item"><span class="figura-name">Box Flores</span><span class="figura-spec">Choc. mixto
+                con bombones macizos · 12 und · 60 gr · 20 cm</span></div>
+            <div class="figura-item"><span class="figura-name">Lápices</span><span class="figura-spec">Chocolate con
+                leche y amargo 60%, figura maciza · 5 und · 200 gr · 16 cm</span></div>
+            <div class="figura-item"><span class="figura-name">Mamadera</span><span class="figura-spec">Chocolate blanco
+                relleno de almendras · 150 gr · 13 cm</span></div>
+            <div class="figura-item"><span class="figura-name">Zapato</span><span class="figura-spec">Chocolate con
+                leche o amargo 60%, figura hueca · 200 gr · 15 cm</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TABLETAS Y MENDIANTS -->
+  <section class="section" id="tabletas">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Para los que saben</span>
+        <h2 class="section-title">Tabletas & Mendiants</h2>
+      </div>
+      <div class="tabletas-layout">
+        <div class="tabletas-col">
+          <div class="tabletas-img-wrap">
+            <img src="imgs/Tabletas_p1.jpg" alt="Mendiants rellenos El Viejo Oso" loading="lazy" />
+          </div>
+          <div class="product-tag">
+            <span class="product-tag-name">Mendiant Relleno</span>
+            <span class="product-tag-weight">30 gr</span>
+            <span class="product-tag-price">$ 9.900</span>
+          </div>
+          <div class="bombon-list bombon-list--sm">
+            <div class="bombon-item"><span class="bombon-name">Pistacho</span><span class="bombon-desc">Chocolate con
+                leche relleno de praliné de pistacho</span></div>
+            <div class="bombon-item"><span class="bombon-name">Frutos rojos</span><span class="bombon-desc">Chocolate
+                amargo 60% relleno de salsa de frutos rojos</span></div>
+            <div class="bombon-item"><span class="bombon-name">Dulce de leche</span><span class="bombon-desc">Chocolate
+                con leche relleno de dulce de leche</span></div>
+            <div class="bombon-item"><span class="bombon-name">Menta</span><span class="bombon-desc">Chocolate amargo
+                60% relleno de caramelo de menta</span></div>
+            <div class="bombon-item"><span class="bombon-name">Café</span><span class="bombon-desc">Chocolate con leche
+                relleno de praliné de café</span></div>
+          </div>
+        </div>
+        <div class="tabletas-col">
+          <div class="tabletas-img-wrap">
+            <img src="imgs/Tabletas_p2.jpg" alt="Tabletas de chocolate El Viejo Oso" loading="lazy" />
+          </div>
+          <div class="product-tag">
+            <span class="product-tag-name">Tabletas</span>
+            <span class="product-tag-weight">100 gr</span>
+            <span class="product-tag-price">$ 21.000</span>
+          </div>
+          <div class="tabletas-list">
+            <div class="tableta-item tableta-item--dark">Amargo 60%</div>
+            <div class="tableta-item tableta-item--dark">Amargo 70%</div>
+            <div class="tableta-item tableta-item--dark">Amargo 80%</div>
+            <div class="tableta-item tableta-item--dark">60% Almendras</div>
+            <div class="tableta-item tableta-item--dark">60% Nibs de cacao</div>
+            <div class="tableta-item tableta-item--dark">60% Nougat</div>
+            <div class="tableta-item tableta-item--milk">35% Dulce de leche</div>
+            <div class="tableta-item tableta-item--milk">Milk 35%</div>
+            <div class="tableta-item tableta-item--milk">35% Almendras</div>
+            <div class="tableta-item tableta-item--milk">35% Nougat</div>
+            <div class="tableta-item tableta-item--sugar">0% Azúcar</div>
+          </div>
+          <p class="origen-note">✦ Blends propios: Bélgica · Francia · Ecuador</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CUIDADOS -->
+  <section class="section section--warm" id="cuidados">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Preservá la magia</span>
+        <h2 class="section-title">Cuidados del Chocolate</h2>
+        <p class="section-lead">Nuestros chocolates son artesanales, sin conservantes. Tratarlos bien es parte de
+          disfrutarlos.</p>
+      </div>
+      <div class="cuidados-grid">
+        <div class="cuidado-card">
+          <div class="cuidado-icon">☀️</div>
+          <h4 class="cuidado-title">En Verano</h4>
+          <p>Conservar en lugar fresco y seco a <strong>20°C y 60% de humedad relativa</strong>. Transportar en vehículo
+            refrigerado y resguardado del sol. No guardar en heladera ni freezer.</p>
+        </div>
+        <div class="cuidado-card">
+          <div class="cuidado-icon">❄️</div>
+          <h4 class="cuidado-title">En Invierno</h4>
+          <p>Mantener a temperatura ambiente alejado de fuentes de calor. Si hace mucho frío, dejar reposar 15 minutos a
+            temperatura cálida antes de consumir para recuperar la textura ideal.</p>
+        </div>
+        <div class="cuidado-card">
+          <div class="cuidado-icon">🤍</div>
+          <h4 class="cuidado-title">Sin conservantes</h4>
+          <p>Todos nuestros productos son elaborados artesanalmente <strong>sin conservantes artificiales</strong>. La
+            fecha de elaboración y vencimiento figura en cada packaging.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="container container--narrow">
+      <div class="section-header">
+        <span class="section-eyebrow">Todo lo que querés saber</span>
+        <h2 class="section-title">Preguntas frecuentes</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary class="faq-q">¿Son aptos para celíacos?</summary>
+          <p class="faq-a">La mayoría de nuestros productos son aptos para celíacos, pero no los recomendamos para
+            personas con alergia severa al gluten debido al riesgo de contaminación cruzada en nuestro taller.</p>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">¿Hacen envíos a domicilio?</summary>
+          <p class="faq-a">Sí, realizamos envíos en zonas aledañas a cada tienda. En épocas de alta demanda (Pascuas,
+            Día de la Madre, Navidad) los envíos pueden estar limitados.</p>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">¿Tienen opciones sin azúcar?</summary>
+          <p class="faq-a">Sí. Ofrecemos barras de chocolate amargo 60% endulzadas con Maltitol, ideales para personas
+            que cuidan su consumo de azúcar.</p>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">¿Tienen opciones veganas?</summary>
+          <p class="faq-a">Contamos con productos elaborados sin lácteos, pero por riesgo de contaminación cruzada en el
+            taller, no los recomendamos para personas con alergia severa a los lácteos.</p>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">¿Por qué las trufas duran solo 7 días?</summary>
+          <p class="faq-a">Porque utilizamos materias primas frescas y no incorporamos conservantes artificiales. La
+            corta vida útil es garantía de calidad y frescura artesanal.</p>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">¿De dónde viene el color en el chocolate?</summary>
+          <p class="faq-a">El color proviene de manteca de cacao coloreada o de chocolate blanco teñido con colorantes
+            comestibles aprobados. Es técnica de cobertura artesanal, no pinturas artificiales.</p>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">¿Se puede guardar en heladera o freezer?</summary>
+          <p class="faq-a">Sí, envueltos individualmente en bolsa de plástico. Aunque recomendamos consumirlos a
+            temperatura ambiente para no perder aroma y sabor.</p>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">¿De dónde viene el chocolate que usan?</summary>
+          <p class="faq-a">Trabajamos con blend propio elaborado a partir de las mejores coberturas del mercado:
+            Bélgica, Francia y Ecuador, según la variedad.</p>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">¿Hacen figuras personalizadas?</summary>
+          <p class="faq-a">Sí, fuera de temporada y sujeto a disponibilidad de moldes. Consultanos con anticipación para
+            coordinar tu pedido especial.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <img src="d5425b68-9a92-4219-a851-e92746a1f6e0_a5-page-0001.webp" alt="El Viejo Oso" class="footer-logo" />
+          <p class="footer-tagline">Chocolatería artesanal de autor.<br>Sin conservantes. Sin apuros.</p>
+        </div>
+        <div class="footer-links">
+          <h5>Navegación</h5>
+          <a href="#catalogo">Catálogo</a>
+          <a href="#figuras">Figuras</a>
+          <a href="#tabletas">Tabletas</a>
+          <a href="#cuidados">Cuidados</a>
+          <a href="#faq">FAQ</a>
+        </div>
+        <div class="footer-social">
+          <h5>Redes</h5>
+          <a href="https://linktr.ee/ElViejoOso" target="_blank" rel="noopener">Linktree ↗</a>
+          <a href="#" aria-disabled="true" class="social-placeholder">Instagram (pronto)</a>
+          <a href="#" aria-disabled="true" class="social-placeholder">Facebook (pronto)</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 El Viejo Oso Chocolatería. Todos los derechos reservados.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Nav scroll effect
+    const nav = document.getElementById('nav');
+    window.addEventListener('scroll', () => {
+      nav.classList.toggle('scrolled', window.scrollY > 60);
+    });
+
+    // Mobile burger
+    const burger = document.getElementById('burger');
+    const mobileMenu = document.getElementById('mobile-menu');
+    burger.addEventListener('click', () => {
+      mobileMenu.classList.toggle('open');
+      burger.classList.toggle('active');
+    });
+    document.querySelectorAll('.mm-link').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.remove('open');
+        burger.classList.remove('active');
+      });
+    });
+
+    // FAQ accordion
+    document.querySelectorAll('.faq-item').forEach(item => {
+      item.addEventListener('toggle', () => {
+        if (item.open) {
+          document.querySelectorAll('.faq-item').forEach(other => {
+            if (other !== item) other.open = false;
+          });
+        }
+      });
+    });
+
+    // Intersection Observer for fade-in
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.box-card, .bombon-item, .figura-card, .cuidado-card, .faq-item, .tableta-item').forEach(el => {
+      el.classList.add('fade-in');
+      observer.observe(el);
+    });
+  </script>
+</body>
+
+</html>
